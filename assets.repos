@@ -43,3 +43,7 @@ repositories:
     type: git
     url: git@gitlab.lrz.de:tum-vt/simulation/sim-intersections.git
     version: main
+  Assets/Sumonity-SBI
+    type: git
+    url: git@gitlab.lrz.de:tum-vt/simulation/sumonity-sbi.git
+    version: main

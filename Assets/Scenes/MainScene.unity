@@ -232,6 +232,11 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 253160463}
   m_Mesh: {fileID: 10209, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!4 &310801131 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 8231f4a6fcd77fa4aa099e38958679ef, type: 3}
+  m_PrefabInstance: {fileID: 1389951489}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &411183320
 GameObject:
   m_ObjectHideFlags: 0
@@ -477,10 +482,11 @@ Transform:
   m_GameObject: {fileID: 552643376}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 1, z: 0, w: -0.00000004371139}
-  m_LocalPosition: {x: 479.78, y: -0.01, z: 500.87}
+  m_LocalPosition: {x: 479.78, y: -0.01, z: 502.87}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children: []
+  m_Children:
+  - {fileID: 310801131}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &726031076
@@ -762,6 +768,63 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3e6f76d19602d8147a7b3ec89391ba9d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+--- !u!1001 &1389951489
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 552643377}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 8231f4a6fcd77fa4aa099e38958679ef, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 8231f4a6fcd77fa4aa099e38958679ef, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 8231f4a6fcd77fa4aa099e38958679ef, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 8231f4a6fcd77fa4aa099e38958679ef, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 8231f4a6fcd77fa4aa099e38958679ef, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 8231f4a6fcd77fa4aa099e38958679ef, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 8231f4a6fcd77fa4aa099e38958679ef, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 8231f4a6fcd77fa4aa099e38958679ef, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 8231f4a6fcd77fa4aa099e38958679ef, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 8231f4a6fcd77fa4aa099e38958679ef, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 8231f4a6fcd77fa4aa099e38958679ef, type: 3}
+      propertyPath: m_Name
+      value: tum_main_campus
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 8231f4a6fcd77fa4aa099e38958679ef, type: 3}
 --- !u!1 &2033356839
 GameObject:
   m_ObjectHideFlags: 1
@@ -829,12 +892,20 @@ PrefabInstance:
       value: 0.1
       objectReference: {fileID: 0}
     - target: {fileID: 2891936277448558506, guid: d18f762cab7f1124b92d6eeb2ad6e358, type: 3}
+      propertyPath: useSumoGui
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2891936277448558506, guid: d18f762cab7f1124b92d6eeb2ad6e358, type: 3}
       propertyPath: sumoConfigFile
       value: 
-      objectReference: {fileID: 102900000, guid: 254870552c5ea3442b73a54a899ad939, type: 3}
+      objectReference: {fileID: 102900000, guid: c4151dc176b9e5d439811b2d023392fa, type: 3}
     - target: {fileID: 2891936277448558506, guid: d18f762cab7f1124b92d6eeb2ad6e358, type: 3}
       propertyPath: startSumoOnStart
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2891936277448558506, guid: d18f762cab7f1124b92d6eeb2ad6e358, type: 3}
+      propertyPath: sumoConfigAssetPath
+      value: Assets/SumoProject/opensource.sumocfg
       objectReference: {fileID: 0}
     - target: {fileID: 8679440075659690299, guid: d18f762cab7f1124b92d6eeb2ad6e358, type: 3}
       propertyPath: m_Name
